@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Unified into [`ChaoanLi/PaperArsenal`](https://github.com/ChaoanLi/PaperArsenal)** — `paper-audit` has been superseded by the deterministic **`paper-rigor`** skill and **`arsenal check`** CLI (cell-coordinate CSV/JSON-to-LaTeX provenance, empirical design checks, figure/table linting, and offline HTML reports) inside **[github.com/ChaoanLi/PaperArsenal](https://github.com/ChaoanLi/PaperArsenal)** · **[Browser Checker & Demo](https://chaoanli.com/PaperArsenal/)**.
+
 # paper-audit
 
 A Claude Code skill for final-pass auditing of academic papers with computational experiments.
